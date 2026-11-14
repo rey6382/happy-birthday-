@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe4ef">
+  <title>Sweet Seventeen, Sayang! 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADING -->
+  <div id="loading">
+    <div class="loading-heart">🤍</div>
+    <h2>Preparing Your Surprise...</h2>
+    <p>A special day for someone special</p>
+    <div class="loading-track">
+      <div id="progress"></div>
+    </div>
+    <span id="loadingText">0%</span>
+    <small>Made with love ♡</small>
+  </div>
+
+  <div class="sparkles" id="sparkles"></div>
+  <div id="floatingHearts"></div>
+
+  <audio id="music" loop>
+    <source src="musik.mp3" type="audio/mpeg">
+  </audio>
+
+  <button class="music-button" onclick="toggleMusic()">🎵</button>
+
+  <!-- 1. COVER -->
+  <section class="page active" id="page0">
+    <div class="card cover">
+      <div class="big-decoration">🎀 🤍 🎀</div>
+      <p class="eyebrow">A SPECIAL DAY FOR SOMEONE SPECIAL</p>
+      <h1>Happy Birthday!</h1>
+      <h2>My Favorite Person 💗</h2>
+      <p class="description">
+        Ada sesuatu yang sudah aku siapkan khusus untuk kamu.
+        Sebuah kejutan kecil di hari yang sangat istimewa.
+      </p>
+      <div class="age-circle">
+        <strong>17</strong>
+        <span>Sweet Seventeen</span>
+      </div>
+      <button class="primary-button" onclick="startExperience()">
+        Buka Hadiah 💌
+      </button>
+      <p class="tiny">A little website, with lots of love ♡</p>
+    </div>
+  </section>
+
+  <!-- 2. GREETING -->
+  <section class="page" id="page1">
+    <div class="card">
+      <span class="number">01 / 09</span>
+      <div class="illustration">🦋</div>
+      <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+      <h1>Untuk Sayang</h1>
+      <p class="description">
+        Hari ini adalah hari yang spesial, karena seseorang
+        yang berharga sedang bertambah usia.
+      </p>
+      <p class="description">
+        Selamat datang di usia 17 tahun.
+        Semoga banyak hal indah menunggumu di depan. 🤍
+      </p>
+      <button class="primary-button" onclick="changePage(2)">
+        Lanjutkan ✨
+      </button>
+    </div>
+  </section>
+
+  <!-- 3. COUNTDOWN -->
+  <section class="page" id="page2">
+    <div class="card">
+      <span class="number">02 / 09</span>
+      <p class="eyebrow">COUNTDOWN TO YOUR DAY</p>
+      <div class="illustration">💗</div>
+      <h1>Sweet Seventeen</h1>
+      <p class="description">Menuju hari ulang tahunmu</p>
+
+      <div class="countdown">
+        <div><strong id="days">00</strong><span>Hari</span></div>
+        <div><strong id="hours">00</strong><span>Jam</span></div>
+        <div><strong id="minutes">00</strong><span>Menit</span></div>
+        <div><strong id="seconds">00</strong><span>Detik</span></div>
+      </div>
+
+      <h2 class="date">17 November 2026</h2>
+      <p class="age-note">Chapter 17 begins here ♡</p>
+      <button class="primary-button" onclick="changePage(3)">
+        Lihat Harapanku 🌷
+      </button>
+    </div>
+  </section>
+
+  <!-- 4. WISHES -->
+  <section class="page" id="page3">
+    <div class="card">
+      <span class="number">03 / 09</span>
+      <p class="eyebrow">MY WISHES FOR YOU</p>
+      <div class="illustration">🌸</div>
+      <h1>17 Wishes For You</h1>
+      <p class="description">
+        Di usia yang baru ini, semoga hal-hal baik selalu
+        datang menghampirimu.
+      </p>
+
+      <div class="wish-list">
+        <p>🤍 Semoga selalu sehat dan bahagia.</p>
+        <p>🤍 Semoga semua impianmu tercapai.</p>
+        <p>🤍 Semoga langkahmu selalu dimudahkan.</p>
+        <p>🤍 Semoga selalu dikelilingi orang baik.</p>
+        <p>🤍 Semoga semakin percaya pada diri sendiri.</p>
+        <p>🤍 Semoga selalu punya alasan untuk tersenyum.</p>
+        <p>🤍 Semoga masa depanmu dipenuhi hal indah.</p>
+      </div>
+
+      <button class="primary-button" onclick="changePage(4)">
+        Lihat Kenangan 📸
+      </button>
+    </div>
+  </section>
+
+  <!-- 5. GALLERY -->
+  <section class="page" id="page4">
+    <div class="card gallery-card">
+      <span class="number">04 / 09</span>
+      <p class="eyebrow">OUR LITTLE MEMORIES</p>
+      <h1>Sweet Memories</h1>
+      <p class="description">
+        Empat foto, banyak cerita, dan kenangan yang berharga.
+      </p>
+
+      <div class="gallery">
+        <div class="photo">
+          <img src="gambar1.jpg" alt="Kenangan 1">
+          <span>Memory One ♡</span>
+        </div>
+        <div class="photo">
+          <img src="gambar2.jpg" alt="Kenangan 2">
+          <span>Memory Two ♡</span>
+        </div>
+        <div class="photo">
+          <img src="gambar3.jpg" alt="Kenangan 3">
+          <span>Memory Three ♡</span>
+        </div>
+        <div class="photo">
+          <img src="gambar4.jpg" alt="Kenangan 4">
+          <span>Memory Four ♡</span>
+        </div>
+      </div>
+
+      <button class="primary-button" onclick="changePage(5)">
+        Baca Suratku 💌
+      </button>
+    </div>
+  </section>
+
+  <!-- 6. LETTER -->
+  <section class="page" id="page5">
+    <div class="card">
+      <span class="number">05 / 09</span>
+      <p class="eyebrow">A LETTER FROM MY HEART</p>
+      <div class="illustration">💌</div>
+      <h1>Dear Sayang</h1>
+      <div class="letter-box">
+        <p id="letterText"></p>
+      </div>
+      <button class="primary-button" onclick="changePage(6)">
+        Lanjutkan 🤍
+      </button>
+    </div>
+  </section>
+
+  <!-- 7. TIMELINE -->
+  <section class="page" id="page6">
+    <div class="card">
+      <span class="number">06 / 09</span>
+      <p class="eyebrow">A STORY TO REMEMBER</p>
+      <div class="illustration">🎀</div>
+      <h1>Our Little Story</h1>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <span>💗</span>
+          <div>
+            <h3>The Beginning</h3>
+            <p>Awal dari sebuah cerita yang indah.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span>🌷</span>
+          <div>
+            <h3>Sweet Memories</h3>
+            <p>Hal sederhana yang menjadi kenangan.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span>✨</span>
+          <div>
+            <h3>Sweet Seventeen</h3>
+            <p>Hari spesial untuk seseorang yang istimewa.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span>🦋</span>
+          <div>
+            <h3>Next Chapter</h3>
+            <p>Semoga lebih banyak cerita baik menanti.</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="primary-button" onclick="changePage(7)">
+        Kata-Kata Untukmu 💕
+      </button>
+    </div>
+  </section>
+
+  <!-- 8. QUOTES -->
+  <section class="page" id="page7">
+    <div class="card">
+      <span class="number">07 / 09</span>
+      <p class="eyebrow">A LITTLE LOVE NOTE</p>
+      <div class="illustration">🤍</div>
+      <h1>Words For You</h1>
+
+      <div class="quote-box">
+        <p>
+          "Usia 17 bukan tentang harus menjadi sempurna,
+          tetapi tentang belajar tumbuh menjadi diri sendiri
+          dan menikmati setiap prosesnya."
+        </p>
+        <p>
+          "Jangan takut bermimpi tinggi. Langkah kecil
+          yang kamu ambil hari ini bisa menjadi awal
+          dari sesuatu yang luar biasa."
+        </p>
+        <p>
+          "Kalau bunga saja bisa membuat dunia lebih indah,
+          senyummu juga punya cara sendiri untuk
+          membuat hari terasa lebih cerah."
+        </p>
+        <div class="flirty-line">
+          "Katanya warna pink itu manis,
+          tapi sepertinya masih kalah manis
+          sama senyummu. 🎀"
+        </div>
+        <div class="flirty-line">
+          "Kalau aku disuruh memilih satu pemandangan
+          favorit, mungkin aku akan memilih senyummu. 🤍"
+        </div>
+      </div>
+
+      <button class="primary-button" onclick="changePage(8)">
+        Make A Wish 🎂
+      </button>
+    </div>
+  </section>
+
+  <!-- 9. CAKE -->
+  <section class="page" id="page8">
+    <div class="card">
+      <span class="number">08 / 09</span>
+      <p class="eyebrow">MAKE A WISH</p>
+      <h1>Happy 17th Birthday!</h1>
+      <div class="cake">🎂</div>
+      <p class="description">
+        Pejamkan mata sebentar dan buat harapan terbaikmu.
+        Semoga satu per satu menjadi nyata.
+      </p>
+      <button class="primary-button" id="candleButton"
+        onclick="blowCandle()">
+        Tiup Lilinnya 🕯️
+      </button>
+      <p id="wishResult"></p>
+      <button class="primary-button hidden" id="finalButton"
+        onclick="changePage(9)">
+        Hadiah Terakhir 💗
+      </button>
+    </div>
+  </section>
+
+  <!-- 10. FINAL -->
+  <section class="page" id="page9">
+    <div class="card final-card">
+      <div class="illustration">💐🎀🤍</div>
+      <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+      <h1>Happy Sweet Seventeen!</h1>
+      <h2>Untuk Sayang Tersayang 💗</h2>
+      <p class="description">
+        Selamat ulang tahun yang ke-17.
+        Semoga setiap hari di usia barumu dipenuhi
+        kebahagiaan, kesehatan, keberanian, dan banyak
+        kesempatan untuk meraih impian.
+      </p>
+      <p class="description">
+        Tetap jadi dirimu sendiri, teruslah bersinar,
+        dan jangan lupa bahwa kamu berharga.
+      </p>
+      <div class="final-message">
+        I love you, sayang🤍🤍 🤍🤍
+      </div>
+      <p class="tiny">Sweet Seventeen • 17.11.2026</p>
+      <button class="primary-button" onclick="restartWebsite()">
+        Ulangi Kejutan ↻
+      </button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
